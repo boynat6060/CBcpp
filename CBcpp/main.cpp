@@ -4,9 +4,16 @@
 using namespace std;
 
 int main() {
-    int numbers[5];
-    numbers[0] = 10;
-    numbers[4] = 50;
-    cout << numbers[0] << endl << numbers[4] << endl;
-    return 0;
+    struct student {
+        string name;
+        int age;
+        char grade;
+    };
+
+    student liam;
+    liam.name = "Liam";
+    liam.age = 16;
+    liam.grade = 'B';
+
+    cout << "Name: " << liam.name << endl << "Age: " << liam.age << endl << "Grade: " << liam.grade << endl;
 }
