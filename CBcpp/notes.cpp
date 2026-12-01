@@ -331,6 +331,16 @@ int main() {
 
     cout << "For function notes, see funcNotes.cpp" << endl;
 
+    /*
+    Scope:
+        Varibles are only avaible to the functions they are created in.
+        If you want a global varible, create it outside of main().
+        a varible defined in main cant be used in a function defined outside of main.
+    */
+
+    
+
+
     cout << endl; //for readability
     return 0;//main func should end with return 0.
     }
